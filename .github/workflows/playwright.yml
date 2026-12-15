@@ -21,8 +21,8 @@ jobs:
       run: npm ci
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps chromium
-    - name: Run Kit waitlist tests
-      run: npx playwright test tests/practice/KitWaitlist.spec.ts --project=chromium --workers=1
+    - name: Run SauceDemo tests
+      run: npx playwright test tests/saucedemo --project=chromium
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
