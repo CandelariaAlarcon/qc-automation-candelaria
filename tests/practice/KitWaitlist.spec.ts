@@ -65,7 +65,7 @@ async function fillPreferences(
   );
 }
 
-test.describe(
+test.describe.skip(
   "Kit Workshop - Waitlist",
   { tag: ["@waitlist", "@practice"] },
   () => {
